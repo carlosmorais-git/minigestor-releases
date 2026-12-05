@@ -6,14 +6,14 @@
 <title>Política de privacidade · Mini Gestor</title>
 <meta name="description" content="O Mini Gestor não coleta, não envia e não vende dados. Tudo o que a loja cadastra fica no computador dela.">
 <link rel="canonical" href="https://minigestor.com.br/privacidade.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 3 60 60'%3E%3Cg fill='%23a341ab'%3E%3Cpath d='M17 8H47Q49 8 50.4 9.4L57.4 16.4Q58 17 58 18V19H6V18Q6 17 6.6 16.4L13.6 9.4Q15 8 17 8Z'/%3E%3Cpath d='M6 21H58V27A6.5 6.5 0 0 1 45 27A6.5 6.5 0 0 1 32 27A6.5 6.5 0 0 1 19 27A6.5 6.5 0 0 1 6 27Z'/%3E%3Cpath d='M10 36.5H54V54A4 4 0 0 1 50 58H38V49A4 4 0 0 0 34 45H30A4 4 0 0 0 26 49V58H14A4 4 0 0 1 10 54Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
 <style>
 :root{
-  --bg:#faf9fa; --paper:#ffffff; --fg:#21152a; --muted:#6c6272; --line:#ebe5ee;
-  --brand:#a341ab; --brand-soft:#f4eaf6; --ink:#280d2b;
+  --bg:#f8f9fb; --paper:#ffffff; --fg:#13202e; --muted:#5d6977; --line:#e3e8ee;
+  --brand:#2b72bd; --brand-soft:#e3eefb; --ink:#0d2036;
   --f-display:"Bricolage Grotesque",system-ui,sans-serif;
   --f-body:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"Geist Mono",ui-monospace,Consolas,monospace;
@@ -21,8 +21,8 @@
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --bg:#120a14; --paper:#1b111e; --fg:#f2ebf3; --muted:#a99dae; --line:#2d2131;
-    --brand:#d996df; --brand-soft:#26142b; --ink:#1f0a22;
+    --bg:#0a111a; --paper:#111b27; --fg:#e9eff6; --muted:#97a4b3; --line:#1f2b3a;
+    --brand:#86b8ea; --brand-soft:#13243a; --ink:#0a1a2c;
     color-scheme:dark;
   }
 }
@@ -33,8 +33,7 @@ a{color:var(--brand)}
 .wrap{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
 .marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--f-display);font-weight:700;font-size:18px}
-.marca span{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:#a341ab}
-.marca svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.marca img{width:32px;height:32px;display:block}
 .topo nav a{color:rgba(255,255,255,.8);text-decoration:none;font-size:14px}
 .topo nav a:hover{color:#fff}
 main.wrap{padding-block:clamp(40px,7vw,72px)}
@@ -57,7 +56,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <header class="topo">
   <div class="wrap">
     <a class="marca" href="./">
-      <span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m2 7 4.4-4.4A2 2 0 0 1 7.8 2h8.4a2 2 0 0 1 1.4.6L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></svg></span>
+      <img src="telas/icone-branco.png" width="32" height="32" alt="">
       Mini Gestor
     </a>
     <nav><a href="./">Voltar ao site</a></nav>
@@ -67,7 +66,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <main class="wrap">
   <span class="eyebrow">Privacidade</span>
   <h1>Política de privacidade</h1>
-  <p class="data">Atualizada em 14 de novembro de 2026.</p>
+  <p class="data">Atualizada em 5 de dezembro de 2026.</p>
 
   <div class="resumo">
     <strong>O Mini Gestor não coleta, não envia e não vende dados.</strong>
@@ -78,16 +77,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <h2>Que dados o app guarda</h2>
   <p>Só o que a loja cadastra ou faz no próprio app:</p>
   <ul>
-    <li>produtos, categorias, preços e estoque;</li>
-    <li>vendas, formas de pagamento e taxas de entrega;</li>
-    <li>clientes que a loja decidir cadastrar: nome, endereço, telefone e e-mail;</li>
-    <li>contas da equipe: nome, usuário e senha (a senha é guardada cifrada, nunca em texto);</li>
+    <li>produtos, categorias, preços e estoque, com a foto ou o ícone que a loja escolher;</li>
+    <li>vendas, formas de pagamento, taxas de entrega e o endereço de cada entrega;</li>
+    <li>observações escritas nos pedidos, com o nome de quem escreveu;</li>
+    <li>clientes que a loja decidir cadastrar: nome, endereços, telefone e e-mail;</li>
+    <li>contas da equipe: nome, usuário, senha e foto (a senha e o código de recuperação do dono são guardados cifrados, nunca em texto);</li>
+    <li>dias e horários de funcionamento da loja;</li>
     <li>preferências da tela, como nome e logo da loja, tema e impressora.</li>
   </ul>
 
   <h2>Onde esses dados ficam</h2>
   <p>
-    No próprio computador, numa pasta do Mini Gestor no Windows. O app não tem servidor na
+    No próprio computador, numa pasta do Mini Gestor no Windows — as fotos também, dentro do
+    banco de dados da loja. O app não tem servidor na
     internet: o que ele usa roda dentro do computador da loja e só aceita conexões dele mesmo.
     O desenvolvedor não tem acesso a esses dados.
   </p>
